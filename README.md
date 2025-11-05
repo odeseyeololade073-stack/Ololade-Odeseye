@@ -1,5 +1,5 @@
 # Hi there, I'm Ololade Odeseye 👋  
-IT Service Delivery & Technical Support Analyst | Cybersecurity Enthusiast | Service Desk Specialist  
+IT Service Delivery & Technical Support Analyst | Cybersecurity Enthusiast | Soc Analyst  
 
 ---
 

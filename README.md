@@ -1,1 +1,5 @@
-# Ololade-Odeseye
+Ololade is a dedicated IT System Support Analyst with a proven track record of managing end-user expectations, swiftly resolving technical issues, and delivering an exceptional customer experience. As a highly motivated, target-focused professional, I bring extensive expertise in IT Helpdesk and system support. My substantial experience comes from actively contributing to project support within small and medium-sized organizations.
+
+I excel as a proficient 1st Line IT Support Analyst and have developed intermediate 2nd Line IT Support skills in administering, installing, and configuring licensed tools and applications for end-users. As a cybersecurity expert, I am adept in threat detection, incident response, risk management, and compliance, underpinned by a strong IT foundation and advanced business acumen from my MBA. 
+
+I possess strong skills in network security, Identity and Access Management (IAM), Security Information and Event Management (SIEM), cloud security (AWS/Azure), and vulnerability management. I effectively leverage powerful tools like Wazuh, pfsense, virtualization technologies, CrowdStrike, QRadar, and Nessus to bolster and fortify organizational defenses, ensuring a safer and more secure environment.
